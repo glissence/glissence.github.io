@@ -5,3 +5,5 @@
 /* V1.2.1: Keep the complete logo inside the hero on all screens. */
 .brand-visual{position:relative;display:block;min-width:0;}
 .brand-visual img{position:absolute;inset:0;margin:auto;display:block;width:65%;height:72%;max-width:none;max-height:none;object-fit:contain;object-position:center;z-index:1;}
+
+.brand-visual img{width:65%;height:72%;object-fit:contain;object-position:center;}
