@@ -7,3 +7,38 @@
 .brand-visual img{position:absolute;inset:0;margin:auto;display:block;width:65%;height:72%;max-width:none;max-height:none;object-fit:contain;object-position:center;z-index:1;}
 
 .brand-visual img{width:65%;height:72%;object-fit:contain;object-position:center;}
+
+
+/* V1.5 — Glissence site-wide visual identity */
+:root{--brand:#7785B5;--paper:#f7f8fc;--white:#fff;--ink:#30384e;--muted:#5f6576;--sage:#7785B5;--line:#dce0ec;--soft:#eef1f9;--accent:#515e91}
+.topbar{background:rgba(252,252,255,.96);border-bottom:3px solid var(--brand)}
+.navlinks{color:#4d566f}.navlinks a:hover,.navlinks a.active{color:var(--accent)}
+.eyebrow,.section-kicker{color:#515e91}
+.page-head{background:linear-gradient(112deg,#f7f8fc 0%,#eaf0fa 39%,#c9d2eb 68%,#7785B5 100%);border-bottom:1px solid #c9d2e9}
+.page-head h1{color:#303b60}.page-head .sub{color:#48536f}
+.content h2,.feature b,.section-title{color:#354062}
+.content p,.content li,.section-intro,.lead{color:#5f6576}
+.feature{background:#edf0f8;box-shadow:inset 3px 0 0 #7785B5}
+.product-link:hover{outline:1px solid #7785B5;background:#e5eaf6}
+.arrow{color:#515e91}
+.back{color:#515e91;border-bottom-color:#7785B5}
+.notice{color:#5f6576}
+.cta{background:#e2e8f5;border-left:3px solid #7785B5}
+.cta h3{color:#354062}
+.cta a{color:#fff;background:#515e91;border:1px solid #515e91;padding:9px 15px;display:inline-block}
+.cta a:hover{background:#394879}
+.btnlink{color:#43527f;border-color:#7785B5}
+.footer{color:#536180;border-top:1px solid #dce0ec}
+.chakra-page{color:#30384e}
+.chakra-hero{background:linear-gradient(125deg,#f2f5fc 0%,#dfe6f6 57%,#a3b0d5 100%);border:1px solid #c9d2e9}
+.chakra-hero h1,.chakra-page h2{color:#354062}
+.chakra-hero .btnlink{padding:9px 15px;background:#515e91;color:#fff;border:1px solid #515e91}
+.chapter-nav{border-bottom-color:#c9d2e9;color:#465681}
+.chapter-nav a:hover{color:#35467a;text-decoration:underline}
+.chakra-button{color:#30384e}
+.chakra-button[aria-pressed=true]{background:#e7ecf7;outline-color:var(--tone)}
+.chakra-panel{background:#edf0f8;border-left-color:var(--tone)}
+.guide-grid article,.chakra-page details{background:#edf0f8}
+.guide-grid small,.guide-image span{color:#536180}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #515e91;outline-offset:4px}
+@media(max-width:760px){.page-head{background:linear-gradient(140deg,#f7f8fc 0%,#eaf0fa 45%,#c9d2eb 78%,#7785B5 100%)}.navlinks{top:69px;background:#f7f8fc}}
